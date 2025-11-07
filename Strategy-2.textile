@@ -1,0 +1,26 @@
+**# Strategy 2: Automated Threat Hunting**
+
+Traditional cybersecurity teams spend countless hours manually checking logs, network data, and alerts to find threats. This process is slow, reactive, and human-dependent. Automated Threat Hunting transforms this by using AI-driven agents and automation frameworks that continuously analyze large volumes of data in real-time to detect abnormal patterns, hidden malware, or lateral movement across the network.
+
+AI threat-hunting systems are designed to think like attackers — they simulate hacker behaviors and track suspicious activities that could indicate a breach. Using Machine Learning (ML) and Natural Language Processing (NLP), these systems can study logs, emails, and even endpoint communications to recognize potential compromises before damage occurs.
+
+Automated hunters never sleep; they operate 24/7, scanning terabytes of information across cloud servers, IoT devices, and enterprise endpoints. Once a possible threat is detected, they can prioritize, isolate, and escalate the incident instantly — drastically reducing the time to detection (TTD) and response (TTR).
+
+This shift from manual to intelligent automation ensures that even stealthy attackers are detected quickly, minimizing financial and operational impact.
+
+**🧠 AI Role**
+
+AI acts as a digital hunter, constantly scanning and analyzing massive datasets using pattern recognition, clustering, and anomaly detection algorithms.
+
+**💡 Practical Use Example**
+
+Tools like Microsoft Sentinel and Elastic Security integrate AI-driven threat-hunting features that automatically identify and correlate suspicious activities across networks.
+
+**Text-Based Diagram**
+[System Logs + Network Traffic]
+             ↓
+    [AI Threat Hunting Engine]
+             ↓
+ [Anomaly Found → Context Analysis]
+             ↓
+ [Automatic Alert → Containment]
